@@ -128,13 +128,14 @@ def publish(post, dry_run, check=False):
         print(f"   {video}")
         print(f"   {cover}")
         print("   caption: " + post["caption"].splitlines()[0])
-        print(f"   etichetta IA: is_ai_generated={'true' if ia else 'false'}")
+        print(f"   etichetta IA: {'is_ai_generated=true' if ia else 'nessuna'}")
         pc = post.get("primo_commento")
         print("   primo commento: " + (pc.splitlines()[0][:100] if pc else "(nessuno)"))
         return None
+    extra = {"is_ai_generated": "true"} if ia else {}   # senza etichetta: il parametro non si manda proprio
     container = call_or_exit(
         "POST", f"{user}/media", media_type="REELS", video_url=video, cover_url=cover,
-        share_to_feed="true", caption=post["caption"], is_ai_generated="true" if ia else "false")["id"]
+        share_to_feed="true", caption=post["caption"], **extra)["id"]
     wait_ready(container)
     if check:
         # Instagram ha scaricato e accettato il video: senza media_publish il container scade da solo.

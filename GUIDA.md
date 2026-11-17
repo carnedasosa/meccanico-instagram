@@ -30,7 +30,7 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
 ```json
 {
   "quando": "2026-11-20T18:00",
-  "video": "03-abs.mp4",
+  "video": "03-abs-FINALE.mp4",
   "copertina": "03-copertina.png",
   "meccanico_ok": false,
   "etichetta_ia": true,
@@ -41,9 +41,9 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
 
 - **`meccanico_ok`**: finché non è `true`, il reel **non entra in calendario**. Va messo `true` solo dopo la revisione del meccanico (regola del progetto).
 - **`quando`**: ora italiana. Vuoto = non in calendario.
-- **`video`**: il master finale. Il `-GIUNTA-LOOP.mp4` viene rifiutato; un nome con `PROVA` dà solo un avviso.
-- **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel).
-- **`etichetta_ia`**: la voce è sintetica (Gemini TTS), quindi Instagram mostra «Info IA». Come Lino e Il Conto.
+- **`video`**: il master finale. Dopo l'approvazione si rinomina da `-PROVA.mp4` a `-FINALE.mp4` (`video/LEGGIMI.md`) e si aggiorna qui. Il `-GIUNTA-LOOP.mp4` viene rifiutato; un nome con `PROVA` dà solo un avviso.
+- **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel). **Oggi c'è solo la bozza `didascalia.BOZZA.txt`:** finché non la approvi e non la rinomini in `didascalia.txt`, `carica.py` non mette in calendario nessun reel senza caption propria.
+- **`etichetta_ia`**: impostata a `true` di default perché la voce è sintetica (Gemini TTS), come per Lino e Il Conto: Instagram mostra «Info IA». È una scelta tua: con `false` il parametro non viene mandato.
 - **`primo_commento`**: facoltativo, serve il permesso `instagram_business_manage_comments`.
 
 ## Il flusso per ogni reel
@@ -71,8 +71,11 @@ App Instagram → Impostazioni e attività → Tipo di account e strumenti → *
 
 ### 3. Il repository (lo crea Claude quando dai il via)
 
+Da fare **subito prima del token**: senza token ogni giro su GitHub risulta rosso (il passo dei numeri si ferma con «Manca IG_ACCESS_TOKEN»). Per questo il workflow si spegne appena creato il repo e si riaccende dopo il token.
+
 ```bash
 gh repo create carnedasosa/meccanico-instagram --public --source=. --push
+gh workflow disable pubblica.yml -R carnedasosa/meccanico-instagram
 ```
 
 ### 4. Il token
@@ -83,7 +86,13 @@ gh repo create carnedasosa/meccanico-instagram --public --source=. --push
 python pubblicazione/imposta_token.py
 ```
 
-Dura **60 giorni**: segnati la scadenza. Meta a volte lo invalida prima (errore 190): si rigenera e si rilancia lo stesso script.
+Poi riaccendi il workflow:
+
+```bash
+gh workflow enable pubblica.yml -R carnedasosa/meccanico-instagram
+```
+
+Il token dura **60 giorni**: segnati la scadenza. Meta a volte lo invalida prima (errore 190): si rigenera e si rilancia lo stesso script.
 
 ### 5. Verifica finale (non pubblica niente)
 Con almeno un reel in calendario e il token salvato:

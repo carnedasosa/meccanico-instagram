@@ -4,9 +4,9 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 
 | Quando | Reel | Stato |
 |---|---|---|
-| 2026-12-04T16:00 | 03-abs | in calendario |
-| 2026-12-05T16:00 | 02-differenziale | in calendario |
-| 2026-12-06T16:00 | 01-velocita | in calendario |
+| 2026-12-04T16:00 | 03-abs | pubblicato |
+| 2026-12-04T16:00 | 02-differenziale | in calendario |
+| 2026-12-05T16:00 | 01-velocita | in calendario |
 
 ## 03-abs
 

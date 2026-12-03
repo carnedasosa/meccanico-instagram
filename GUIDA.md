@@ -42,7 +42,7 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
 - **`meccanico_ok`**: finché non è `true`, il reel **non entra in calendario**. Va messo `true` solo dopo la revisione del meccanico (regola del progetto).
 - **`quando`**: ora italiana. Vuoto = non in calendario.
 - **`video`**: il master finale. Dopo l'approvazione si rinomina da `-PROVA.mp4` a `-FINALE.mp4` (`video/LEGGIMI.md`) e si aggiorna qui. Il `-GIUNTA-LOOP.mp4` viene rifiutato; un nome con `PROVA` dà solo un avviso.
-- **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel). **Oggi c'è solo la bozza `didascalia.BOZZA.txt`:** finché non la approvi e non la rinomini in `didascalia.txt`, `carica.py` non mette in calendario nessun reel senza caption propria.
+- **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel). Definitiva dal 3/12/2026. Se manca, `carica.py` non mette in calendario nessun reel senza caption propria.
 - **`etichetta_ia`**: impostata a `true` di default perché la voce è sintetica (Gemini TTS), come per Lino e Il Conto: Instagram mostra «Info IA». È una scelta tua: con `false` il parametro non viene mandato.
 - **`primo_commento`**: facoltativo, serve il permesso `instagram_business_manage_comments`.
 

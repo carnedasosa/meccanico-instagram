@@ -1,0 +1,39 @@
+# @meccanico.spiega: calendario e caption
+
+Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicazione.json` del reel e rilancia.
+
+| Quando | Reel | Stato |
+|---|---|---|
+| 2026-12-04T16:00 | 03-abs | in calendario |
+| 2026-12-05T16:00 | 02-differenziale | in calendario |
+| 2026-12-06T16:00 | 01-velocita | in calendario |
+
+## 03-abs
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 02-differenziale
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 01-velocita
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```

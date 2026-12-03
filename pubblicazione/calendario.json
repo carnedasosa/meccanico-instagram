@@ -1,4 +1,32 @@
 {
   "fuso_orario": "Europe/Rome",
-  "post": []
+  "post": [
+    {
+      "id": "03-abs",
+      "quando": "2026-12-04T16:00",
+      "video": "03-abs.mp4",
+      "copertina": "03-abs-cover.jpg",
+      "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    },
+    {
+      "id": "02-differenziale",
+      "quando": "2026-12-05T16:00",
+      "video": "02-differenziale.mp4",
+      "copertina": "02-differenziale-cover.jpg",
+      "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    },
+    {
+      "id": "01-velocita",
+      "quando": "2026-12-06T16:00",
+      "video": "01-velocita.mp4",
+      "copertina": "01-velocita-cover.jpg",
+      "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    }
+  ]
 }

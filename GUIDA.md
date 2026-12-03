@@ -4,7 +4,7 @@ Preparata il 17/11/2026. Stesso metodo di Wine Life, @glispiegoni e Il Conto (co
 
 (@lino.cedolino usa un altro sistema, che gira sul PC: `PROFILO-TIKTOK-2/automazione`. Qui non c'entra.)
 
-**Stato al 3/12/2026:** repository creato, token salvato e controllato (valido per @meccanico.spiega), **workflow acceso**. Il calendario è vuoto, quindi non esce niente finché un reel non ha meccanico_ok: true e una data. Token generato il 3/12/2026: **rinnovalo entro il 25/01/2027**. Mancano le attività di Windows (servono l'ora di uscita).
+**Stato al 3/12/2026:** repository creato, token salvato e controllato (valido per @meccanico.spiega), **workflow acceso**. Il calendario è vuoto, quindi non esce niente finché un reel non ha `meccanico_ok: true` e una data. I reel escono alle **16:00** (nella scheda `"quando": "AAAA-MM-GGT16:00"`). Token generato il 3/12/2026: **rinnovalo entro il 25/01/2027**. Attività di Windows create e provate il 3/12.
 
 ## Mappa
 
@@ -103,8 +103,18 @@ gh workflow run pubblica.yml -R carnedasosa/meccanico-instagram -f post=03-abs -
 
 Instagram scarica il video, risponde `FINISHED`, ma non lo pubblica.
 
-## Riserva su Windows
-Da creare quando c'è l'ora di uscita: «Meccanico - pubblica reel» (ora di uscita +5 e +35 minuti) e «Meccanico - controlla token» (la mattina), tutte e due lanciano `windows/giro.ps1`. Il PC deve essere acceso, con la sessione aperta. Storico in `%LOCALAPPDATA%\meccanico-giro.log`.
+## Riserva su Windows (attiva dal 3/12/2026)
+Due attività lanciano `windows/giro.ps1`, che avvia il giro su GitHub e **apre una finestra «Meccanico Spiega» se fallisce**:
+
+- **«Meccanico - pubblica reel»**, ogni giorno alle **16:05 e 16:35**: pubblica solo il reel già arrivato alla sua ora; `pubblicati.json` impedisce che esca due volte.
+- **«Meccanico - controlla token»**, ogni giorno alle **9:30**: controlla solo il token. Se compare la finestra, hai tempo fino alle 16:00 per rigenerarlo.
+
+Il PC deve essere acceso, con la tua sessione aperta; altrimenti le attività partono appena rientri. Storico in `%LOCALAPPDATA%\meccanico-giro.log`. Se cambi l'ora dei reel, cambia anche l'ora delle attività; se sposti la cartella, vanno ricreate. Per toglierle:
+
+```powershell
+Unregister-ScheduledTask -TaskName "Meccanico - pubblica reel"
+Unregister-ScheduledTask -TaskName "Meccanico - controlla token"
+```
 
 ## Fermare tutto
 - `gh workflow disable pubblica.yml -R carnedasosa/meccanico-instagram` (riaccendere: `enable`).

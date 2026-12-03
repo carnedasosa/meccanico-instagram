@@ -4,7 +4,7 @@ Preparata il 17/11/2026. Stesso metodo di Wine Life, @glispiegoni e Il Conto (co
 
 (@lino.cedolino usa un altro sistema, che gira sul PC: `PROFILO-TIKTOK-2/automazione`. Qui non c'entra.)
 
-**Stato al 17/11/2026:** tutto pronto solo in locale. Repository GitHub non creato, nessun token, calendario vuoto, attività di Windows non create. **Niente può uscire.**
+**Stato al 3/12/2026:** repository carnedasosa/meccanico-instagram creato e caricato, **workflow spento**. Nessun token, calendario vuoto, attività di Windows non create. **Niente può uscire.** Il prossimo passo del punto 3 qui sotto è già fatto: resta il token (punto 4), poi gh workflow enable.
 
 ## Mappa
 

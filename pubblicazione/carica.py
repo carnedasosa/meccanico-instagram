@@ -53,7 +53,7 @@ ETICHETTA_IA_DEFAULT = True # la voce è sintetica (Gemini TTS): Instagram mostr
 
 
 def carica_json(path):
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+    return json.loads(Path(path).read_text(encoding="utf-8-sig"))   # -sig: accetta anche i file salvati con il BOM (Blocco note, PowerShell)
 
 
 def ffprobe(path):

@@ -4,7 +4,7 @@ Preparata il 17/11/2026. Stesso metodo di Wine Life, @glispiegoni e Il Conto (co
 
 (@lino.cedolino usa un altro sistema, che gira sul PC: `PROFILO-TIKTOK-2/automazione`. Qui non c'entra.)
 
-**Stato al 3/12/2026:** repository carnedasosa/meccanico-instagram creato e caricato, **workflow spento**. Nessun token, calendario vuoto, attività di Windows non create. **Niente può uscire.** Il prossimo passo del punto 3 qui sotto è già fatto: resta il token (punto 4), poi gh workflow enable.
+**Stato al 3/12/2026:** repository creato, token salvato e controllato (valido per @meccanico.spiega), **workflow acceso**. Il calendario è vuoto, quindi non esce niente finché un reel non ha meccanico_ok: true e una data. Token generato il 3/12/2026: **rinnovalo entro il 25/01/2027**. Mancano le attività di Windows (servono l'ora di uscita).
 
 ## Mappa
 

@@ -10,7 +10,7 @@ Formato di pubblicazione.json (i percorsi sono relativi alla cartella del reel):
     "quando": "2026-11-20T18:00",          # ora italiana; vuoto = non ancora in calendario
     "video": "03-abs.mp4",                 # il master finale (mai il -GIUNTA-LOOP)
     "copertina": "03-copertina.png",       # PNG o JPEG: il PNG viene convertito
-    "meccanico_ok": false,                 # true SOLO dopo la revisione del meccanico
+    "meccanico_ok": false,                 # true dopo la revisione del meccanico (reel della routine automatica: revisione dopo l'uscita, dal 3/12/2026)
     "etichetta_ia": true,                  # facoltativo: dichiarazione IA di Instagram (default qui sotto)
     "caption": "",                         # facoltativo: se vuoto si usa didascalia.txt
     "primo_commento": ""                   # facoltativo: serve il permesso instagram_business_manage_comments

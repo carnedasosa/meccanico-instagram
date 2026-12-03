@@ -39,7 +39,7 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
 }
 ```
 
-- **`meccanico_ok`**: finché non è `true`, il reel **non entra in calendario**. Va messo `true` solo dopo la revisione del meccanico (regola del progetto).
+- **`meccanico_ok`**: finché non è `true`, il reel **non entra in calendario**. Va messo `true` solo dopo la revisione del meccanico (regola del progetto), tranne che per i reel della produzione automatica: dal 3/12/2026, per decisione dell'utente, la routine lo mette `true` da sola e il meccanico rivede il reel dopo l'uscita (campo `revisione_meccanico`, ignorato da `carica.py`; procedura in `../PRODUZIONE-AUTOMATICA.md`).
 - **`quando`**: ora italiana. Vuoto = non in calendario.
 - **`video`**: il master finale. Dopo l'approvazione si rinomina da `-PROVA.mp4` a `-FINALE.mp4` (`video/LEGGIMI.md`) e si aggiorna qui. Il `-GIUNTA-LOOP.mp4` viene rifiutato; un nome con `PROVA` dà solo un avviso.
 - **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel). Definitiva dal 3/12/2026. Se manca, `carica.py` non mette in calendario nessun reel senza caption propria.

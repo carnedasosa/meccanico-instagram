@@ -6,9 +6,10 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 |---|---|---|
 | 2026-12-04T16:00 | 03-abs | pubblicato |
 | 2026-12-04T16:00 | 02-differenziale | pubblicato |
-| 2026-12-05T16:00 | 01-velocita | in calendario |
-| 2026-12-06T16:00 | 04-turbo | in calendario |
-| 2026-12-07T16:00 | 05-batteria | in calendario |
+| 2026-12-05T16:00 | 01-velocita | pubblicato |
+| 2026-12-06T16:00 | 04-turbo | pubblicato |
+| 2026-12-07T16:00 | 05-batteria | pubblicato |
+| 2026-12-09T16:00 | 06-climatizzatore | in calendario |
 
 ## 03-abs
 
@@ -51,6 +52,16 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ```
 
 ## 05-batteria
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 06-climatizzatore
 
 ```
 🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…

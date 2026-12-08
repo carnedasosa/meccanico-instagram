@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-07T15:49:37Z",
+  "letto_il": "2026-12-08T03:29:34Z",
   "account": {
     "username": "meccanico.spiega",
-    "follower": 5,
+    "follower": 20,
     "seguiti": 0,
     "post": 5
   },
@@ -14,65 +14,65 @@
       "permalink": "https://www.instagram.com/reel/DgpyXpth5h1/",
       "pubblicato_il": "2026-12-07T15:49:27+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 108,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 0,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 0
+      "copertura": 2591,
+      "visualizzazioni": 3005,
+      "salvataggi": 13,
+      "condivisioni": 1,
+      "interazioni": 124
     },
     {
       "media_id": "17919948477521231",
       "permalink": "https://www.instagram.com/reel/DgnIuONhhGK/",
       "pubblicato_il": "2026-12-06T15:07:02+0000",
       "tipo": "REELS",
-      "like": 9,
+      "like": 10,
       "commenti": 0,
-      "copertura": 118,
-      "visualizzazioni": 136,
+      "copertura": 123,
+      "visualizzazioni": 141,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 9
+      "interazioni": 10
     },
     {
       "media_id": "17971904295233232",
       "permalink": "https://www.instagram.com/reel/Dgkj3TUhJaP/",
       "pubblicato_il": "2026-12-05T15:06:10+0000",
       "tipo": "REELS",
-      "like": 170,
+      "like": 171,
       "commenti": 4,
       "copertura": 3006,
-      "visualizzazioni": 3374,
-      "salvataggi": 13,
+      "visualizzazioni": 3383,
+      "salvataggi": 14,
       "condivisioni": 6,
-      "interazioni": 197
+      "interazioni": 199
     },
     {
       "media_id": "18170733547470641",
       "permalink": "https://www.instagram.com/reel/Dgh_LBqx120/",
       "pubblicato_il": "2026-12-04T15:07:04+0000",
       "tipo": "REELS",
-      "like": 2,
+      "like": 3,
       "commenti": 0,
-      "copertura": 116,
-      "visualizzazioni": 130,
+      "copertura": 121,
+      "visualizzazioni": 137,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 2
+      "interazioni": 3
     },
     {
       "media_id": "18141368620793175",
       "permalink": "https://www.instagram.com/reel/DgfjPoXzrG1/",
       "pubblicato_il": "2026-12-03T16:24:33+0000",
       "tipo": "REELS",
-      "like": 3,
+      "like": 4,
       "commenti": 0,
-      "copertura": 119,
-      "visualizzazioni": 126,
+      "copertura": 124,
+      "visualizzazioni": 132,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 3
+      "interazioni": 4
     }
   ],
   "errore": null

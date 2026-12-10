@@ -11,6 +11,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-07T16:00 | 05-batteria | pubblicato |
 | 2026-12-09T16:00 | 06-climatizzatore | pubblicato |
 | 2026-12-11T16:00 | 07-aquaplaning | in calendario |
+| 2026-12-12T16:00 | 08-olio | in calendario |
 
 ## 03-abs
 
@@ -73,6 +74,16 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ```
 
 ## 07-aquaplaning
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 08-olio
 
 ```
 🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…

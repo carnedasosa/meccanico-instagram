@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-11T15:35:21Z",
+  "letto_il": "2026-12-12T03:40:39Z",
   "account": {
     "username": "meccanico.spiega",
-    "follower": 74,
+    "follower": 84,
     "seguiti": 1,
     "post": 7
   },
@@ -14,13 +14,13 @@
       "permalink": "https://www.instagram.com/reel/Dg0Az7jzbnT/",
       "pubblicato_il": "2026-12-11T15:07:38+0000",
       "tipo": "REELS",
-      "like": 2,
+      "like": 60,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 60,
-      "salvataggi": 0,
-      "condivisioni": 0,
-      "interazioni": 2
+      "copertura": 1460,
+      "visualizzazioni": 1626,
+      "salvataggi": 5,
+      "condivisioni": 4,
+      "interazioni": 69
     },
     {
       "media_id": "18113966492272452",
@@ -29,8 +29,8 @@
       "tipo": "REELS",
       "like": 31,
       "commenti": 0,
-      "copertura": 1071,
-      "visualizzazioni": 1213,
+      "copertura": 1073,
+      "visualizzazioni": 1216,
       "salvataggi": 3,
       "condivisioni": 0,
       "interazioni": 34
@@ -40,13 +40,13 @@
       "permalink": "https://www.instagram.com/reel/DgpyXpth5h1/",
       "pubblicato_il": "2026-12-07T15:49:27+0000",
       "tipo": "REELS",
-      "like": 570,
+      "like": 607,
       "commenti": 0,
-      "copertura": 14352,
-      "visualizzazioni": 17206,
-      "salvataggi": 56,
-      "condivisioni": 24,
-      "interazioni": 657
+      "copertura": 15007,
+      "visualizzazioni": 18019,
+      "salvataggi": 58,
+      "condivisioni": 25,
+      "interazioni": 699
     },
     {
       "media_id": "17919948477521231",
@@ -55,8 +55,8 @@
       "tipo": "REELS",
       "like": 14,
       "commenti": 0,
-      "copertura": 149,
-      "visualizzazioni": 171,
+      "copertura": 150,
+      "visualizzazioni": 173,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 14
@@ -69,7 +69,7 @@
       "like": 174,
       "commenti": 4,
       "copertura": 3036,
-      "visualizzazioni": 3428,
+      "visualizzazioni": 3432,
       "salvataggi": 14,
       "condivisioni": 6,
       "interazioni": 201
@@ -81,8 +81,8 @@
       "tipo": "REELS",
       "like": 6,
       "commenti": 0,
-      "copertura": 144,
-      "visualizzazioni": 170,
+      "copertura": 145,
+      "visualizzazioni": 173,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 6
@@ -94,8 +94,8 @@
       "tipo": "REELS",
       "like": 6,
       "commenti": 0,
-      "copertura": 148,
-      "visualizzazioni": 163,
+      "copertura": 150,
+      "visualizzazioni": 168,
       "salvataggi": 1,
       "condivisioni": 0,
       "interazioni": 7

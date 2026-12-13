@@ -1,9 +1,9 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-13T15:07:00Z",
+  "letto_il": "2026-12-13T15:35:25Z",
   "account": {
     "username": "meccanico.spiega",
-    "follower": 108,
+    "follower": 109,
     "seguiti": 1,
     "post": 9
   },
@@ -14,26 +14,26 @@
       "permalink": "https://www.instagram.com/reel/Dg5KTarO3l6/",
       "pubblicato_il": "2026-12-13T15:06:46+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 3,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 0,
+      "copertura": 2,
+      "visualizzazioni": 78,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 0
+      "interazioni": 3
     },
     {
       "media_id": "17951870493363601",
       "permalink": "https://www.instagram.com/reel/Dg2lcAQMaZs/",
       "pubblicato_il": "2026-12-12T15:06:14+0000",
       "tipo": "REELS",
-      "like": 138,
+      "like": 141,
       "commenti": 0,
-      "copertura": 2681,
-      "visualizzazioni": 3200,
+      "copertura": 2768,
+      "visualizzazioni": 3250,
       "salvataggi": 17,
       "condivisioni": 12,
-      "interazioni": 169
+      "interazioni": 173
     },
     {
       "media_id": "17921659899497136",
@@ -43,7 +43,7 @@
       "like": 63,
       "commenti": 0,
       "copertura": 1552,
-      "visualizzazioni": 1759,
+      "visualizzazioni": 1760,
       "salvataggi": 7,
       "condivisioni": 4,
       "interazioni": 75
@@ -68,8 +68,8 @@
       "tipo": "REELS",
       "like": 621,
       "commenti": 0,
-      "copertura": 15457,
-      "visualizzazioni": 18555,
+      "copertura": 15461,
+      "visualizzazioni": 18561,
       "salvataggi": 58,
       "condivisioni": 27,
       "interazioni": 716

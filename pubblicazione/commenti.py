@@ -28,7 +28,8 @@ from pathlib import Path
 
 REPO = "carnedasosa/meccanico-instagram"
 WORKFLOW = "commenti.yml"
-CAMPI = "id,text,timestamp,username,like_count"
+PROFILO = "meccanico.spiega"
+CAMPI = "id,text,timestamp,username,like_count,from"
 PAGINE_MASSIME = 40   # 50 commenti per pagina
 
 
@@ -59,7 +60,13 @@ def leggi(reel):
     visti = {c["id"]: c for c in commenti}
     for c in visti.values():
         c["replies"] = (c.get("replies") or {}).get("data", [])
-    return {"reel": m, "commenti": list(visti.values())}
+    # Instagram manda le risposte due volte: dentro il commento e anche da sole nell'elenco.
+    # Quelle da sole hanno nome e mi piace giusti: le metto al posto di quelle annidate.
+    annidate = set()
+    for c in visti.values():
+        annidate |= {x["id"] for x in c["replies"]}
+        c["replies"] = [{k: v for k, v in visti.get(x["id"], x).items() if k != "replies"} for x in c["replies"]]
+    return {"reel": m, "commenti": [c for c in visti.values() if c["id"] not in annidate]}
 
 
 def su_github(reel, cert, uscita):
@@ -137,7 +144,7 @@ def scarica(reel):
 
 def riga(c, rientro=""):
     testo = (c.get("text") or "").replace("\n", " ")
-    nome = c.get("username") or "(nome non disponibile)"
+    nome = c.get("username") or (c.get("from") or {}).get("username") or "(nome non disponibile)"
     return f"{rientro}{c.get('timestamp', '')[:16]}  @{nome}  [{c.get('like_count', 0)} mi piace]  {testo}"
 
 
@@ -147,7 +154,8 @@ def mostra(d):
     print(f"{m['permalink']}  uscito {m['timestamp'][:16]} (ora UTC), {m.get('like_count')} mi piace")
     print(f"{len(commenti)} commenti + {risposte} risposte (Instagram ne conta {m.get('comments_count')})\n")
     for c in sorted(commenti, key=lambda c: -(c.get("like_count") or 0)):
-        print(riga(c))
+        mio = any(r.get("username") == PROFILO for r in c["replies"])
+        print(riga(c) + ("" if mio or c.get("username") == PROFILO else "  << SENZA TUA RISPOSTA"))
         for r in sorted(c["replies"], key=lambda r: r.get("timestamp", "")):
             print(riga(r, "    ↳ "))
 

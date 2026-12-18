@@ -1,0 +1,44 @@
+name: Leggi commenti
+run-name: Leggi commenti ${{ inputs.giro }}
+
+# Solo lettura, separato dalla pubblicazione. Lo lancia pubblicazione/commenti.py dal PC.
+# Il repo è pubblico: i commenti escono solo cifrati con la chiave pubblica ricevuta in "cert".
+on:
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "codice del reel (vuoto = l'ultimo uscito)"
+        required: false
+      cert:
+        description: "certificato pubblico in base64 (lo crea commenti.py)"
+        required: true
+      giro:
+        description: "sigla del giro (la crea commenti.py)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: pubblicazione
+    steps:
+      - uses: actions/checkout@v4
+      - name: Legge e cifra i commenti
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          REEL: ${{ inputs.reel }}
+          CERT: ${{ inputs.cert }}
+        run: |
+          printf '%s' "$CERT" | base64 -d > "$RUNNER_TEMP/cert.pem"
+          python3 commenti.py --reel="$REEL" --su-github "$RUNNER_TEMP/cert.pem" "$RUNNER_TEMP/commenti.cms"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: commenti
+          path: ${{ runner.temp }}/commenti.cms
+          retention-days: 1

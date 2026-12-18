@@ -14,12 +14,14 @@ pubblicazione/
   publish.py         pubblica i reel arrivati alla loro ora (--due), --post ID, --check, --token, --dry-run
   imposta_token.py   salva il token nei Secrets del repo senza mostrarlo (accetta solo @meccanico.spiega)
   insights.py        numeri del profilo per il pannello social (non pubblica)
+  commenti.py        legge i commenti di un reel via API (solo lettura, si lancia dal PC)
   calendario.json    il calendario (lo scrive carica.py)
   caption.md         lo stesso calendario in chiaro (lo scrive carica.py)
   pubblicati.json    i reel già usciti (lo scrive il bot: niente esce due volte)
   video/  jpg/       i file che Instagram scarica da raw.githubusercontent.com
 esempio/             dati FINTI per provare carica.py
 .github/workflows/pubblica.yml   il giro (cron ai minuti 7 e 37)
+.github/workflows/commenti.yml   la lettura dei commenti (solo a mano, la lancia commenti.py)
 windows/giro.ps1     riserva su Windows: lancia il giro e apre una finestra se fallisce
 ```
 
@@ -115,6 +117,17 @@ Il PC deve essere acceso, con la tua sessione aperta; altrimenti le attività pa
 Unregister-ScheduledTask -TaskName "Meccanico - pubblica reel"
 Unregister-ScheduledTask -TaskName "Meccanico - controlla token"
 ```
+
+## Leggere i commenti (dal 18/12/2026)
+Si leggono con la chiamata a Instagram, **non aprendo Chrome**:
+
+```powershell
+python -X utf8 pubblicazione/commenti.py
+```
+
+Senza altro legge l'ultimo reel uscito; per un altro reel si aggiunge `--reel` con il codice o il link. Mostra commenti, risposte, mi piace e segna quelli «SENZA TUA RISPOSTA». Non scrive niente su Instagram.
+
+Il token sta solo nei Secrets, quindi la lettura la fa GitHub. Il repo è pubblico: i commenti escono cifrati con una chiave usa e getta creata sul PC, e il file viene cancellato da GitHub appena scaricato.
 
 ## Fermare tutto
 - `gh workflow disable pubblica.yml -R carnedasosa/meccanico-instagram` (riaccendere: `enable`).

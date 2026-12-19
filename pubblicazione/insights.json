@@ -1,91 +1,104 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-19T13:05:48Z",
+  "letto_il": "2026-12-19T15:06:57Z",
   "account": {
     "username": "meccanico.spiega",
-    "follower": 2228,
+    "follower": 2238,
     "seguiti": 3,
-    "post": 12
+    "post": 13
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18119872964618470",
+      "permalink": "https://www.instagram.com/reel/DhInDlopspD/",
+      "pubblicato_il": "2026-12-19T15:06:42+0000",
+      "tipo": "REELS",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0
+    },
     {
       "media_id": "18138648142748481",
       "permalink": "https://www.instagram.com/reel/DhGCRALBEl1/",
       "pubblicato_il": "2026-12-18T15:06:44+0000",
       "tipo": "REELS",
-      "like": 57,
+      "like": 58,
       "commenti": 0,
-      "copertura": 1682,
-      "visualizzazioni": 2051,
+      "copertura": 1711,
+      "visualizzazioni": 2078,
       "salvataggi": 3,
       "condivisioni": 1,
-      "interazioni": 62
+      "interazioni": 63
     },
     {
       "media_id": "18138538036682670",
       "permalink": "https://www.instagram.com/reel/DhDdbbZKfF7/",
       "pubblicato_il": "2026-12-17T15:06:23+0000",
       "tipo": "REELS",
-      "like": 17646,
+      "like": 17677,
       "commenti": 61,
-      "copertura": 240905,
-      "visualizzazioni": 279955,
-      "salvataggi": 3567,
-      "condivisioni": 3816,
-      "interazioni": 25292
+      "copertura": 241638,
+      "visualizzazioni": 280640,
+      "salvataggi": 3574,
+      "condivisioni": 3823,
+      "interazioni": 25337
     },
     {
       "media_id": "18123934436001254",
       "permalink": "https://www.instagram.com/reel/DhBA3FwBAmH/",
       "pubblicato_il": "2026-12-16T16:18:14+0000",
       "tipo": "REELS",
-      "like": 2160,
+      "like": 2165,
       "commenti": 6,
-      "copertura": 26136,
-      "visualizzazioni": 33913,
-      "salvataggi": 317,
+      "copertura": 26173,
+      "visualizzazioni": 33980,
+      "salvataggi": 318,
       "condivisioni": 184,
-      "interazioni": 2701
+      "interazioni": 2707
     },
     {
       "media_id": "18080131388780499",
       "permalink": "https://www.instagram.com/reel/Dg5KTarO3l6/",
       "pubblicato_il": "2026-12-13T15:06:46+0000",
       "tipo": "REELS",
-      "like": 185,
+      "like": 186,
       "commenti": 0,
-      "copertura": 4203,
-      "visualizzazioni": 4763,
+      "copertura": 4219,
+      "visualizzazioni": 4789,
       "salvataggi": 30,
       "condivisioni": 8,
-      "interazioni": 225
+      "interazioni": 226
     },
     {
       "media_id": "17951870493363601",
       "permalink": "https://www.instagram.com/reel/Dg2lcAQMaZs/",
       "pubblicato_il": "2026-12-12T15:06:14+0000",
       "tipo": "REELS",
-      "like": 269,
+      "like": 270,
       "commenti": 0,
       "copertura": 4913,
-      "visualizzazioni": 5819,
+      "visualizzazioni": 5845,
       "salvataggi": 36,
       "condivisioni": 24,
-      "interazioni": 333
+      "interazioni": 334
     },
     {
       "media_id": "17921659899497136",
       "permalink": "https://www.instagram.com/reel/Dg0Az7jzbnT/",
       "pubblicato_il": "2026-12-11T15:07:38+0000",
       "tipo": "REELS",
-      "like": 134,
+      "like": 135,
       "commenti": 1,
-      "copertura": 3230,
-      "visualizzazioni": 3733,
+      "copertura": 3250,
+      "visualizzazioni": 3748,
       "salvataggi": 11,
       "condivisioni": 10,
-      "interazioni": 158
+      "interazioni": 159
     },
     {
       "media_id": "18113966492272452",
@@ -94,8 +107,8 @@
       "tipo": "REELS",
       "like": 78,
       "commenti": 0,
-      "copertura": 2549,
-      "visualizzazioni": 2907,
+      "copertura": 2556,
+      "visualizzazioni": 2917,
       "salvataggi": 9,
       "condivisioni": 2,
       "interazioni": 90
@@ -105,26 +118,26 @@
       "permalink": "https://www.instagram.com/reel/DgpyXpth5h1/",
       "pubblicato_il": "2026-12-07T15:49:27+0000",
       "tipo": "REELS",
-      "like": 834,
+      "like": 841,
       "commenti": 1,
-      "copertura": 18672,
-      "visualizzazioni": 22947,
-      "salvataggi": 95,
+      "copertura": 18699,
+      "visualizzazioni": 23031,
+      "salvataggi": 96,
       "condivisioni": 40,
-      "interazioni": 984
+      "interazioni": 992
     },
     {
       "media_id": "17919948477521231",
       "permalink": "https://www.instagram.com/reel/DgnIuONhhGK/",
       "pubblicato_il": "2026-12-06T15:07:02+0000",
       "tipo": "REELS",
-      "like": 62,
+      "like": 64,
       "commenti": 0,
-      "copertura": 1341,
-      "visualizzazioni": 1609,
+      "copertura": 1345,
+      "visualizzazioni": 1618,
       "salvataggi": 6,
       "condivisioni": 3,
-      "interazioni": 72
+      "interazioni": 74
     },
     {
       "media_id": "17971904295233232",
@@ -133,8 +146,8 @@
       "tipo": "REELS",
       "like": 220,
       "commenti": 4,
-      "copertura": 4097,
-      "visualizzazioni": 4673,
+      "copertura": 4105,
+      "visualizzazioni": 4680,
       "salvataggi": 15,
       "condivisioni": 10,
       "interazioni": 254
@@ -144,26 +157,26 @@
       "permalink": "https://www.instagram.com/reel/Dgh_LBqx120/",
       "pubblicato_il": "2026-12-04T15:07:04+0000",
       "tipo": "REELS",
-      "like": 50,
+      "like": 51,
       "commenti": 0,
-      "copertura": 1049,
-      "visualizzazioni": 1446,
+      "copertura": 1053,
+      "visualizzazioni": 1455,
       "salvataggi": 3,
       "condivisioni": 1,
-      "interazioni": 56
+      "interazioni": 57
     },
     {
       "media_id": "18141368620793175",
       "permalink": "https://www.instagram.com/reel/DgfjPoXzrG1/",
       "pubblicato_il": "2026-12-03T16:24:33+0000",
       "tipo": "REELS",
-      "like": 43,
+      "like": 44,
       "commenti": 0,
-      "copertura": 895,
-      "visualizzazioni": 1096,
+      "copertura": 901,
+      "visualizzazioni": 1110,
       "salvataggi": 2,
       "condivisioni": 5,
-      "interazioni": 51
+      "interazioni": 52
     }
   ],
   "errore": null

@@ -20,6 +20,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-20T16:00 | 14-motore-scoppio | in calendario |
 | 2026-12-21T16:00 | 15-keyless | in calendario |
 | 2026-12-22T16:00 | 16-cambio | in calendario |
+| 2026-12-23T16:00 | 17-iniettori | in calendario |
 
 ## 03-abs
 
@@ -172,6 +173,16 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ```
 
 ## 16-cambio
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 17-iniettori
 
 ```
 🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…

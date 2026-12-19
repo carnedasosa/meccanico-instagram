@@ -119,17 +119,8 @@
       "primo_commento": ""
     },
     {
-      "id": "14-motore-scoppio",
-      "quando": "2026-12-20T16:00",
-      "video": "14-motore-scoppio.mp4",
-      "copertina": "14-motore-scoppio-cover.jpg",
-      "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
-      "etichetta_ia": true,
-      "primo_commento": ""
-    },
-    {
       "id": "16-cambio",
-      "quando": "2026-12-21T16:00",
+      "quando": "2026-12-20T16:00",
       "video": "16-cambio.mp4",
       "copertina": "16-cambio-cover.jpg",
       "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
@@ -138,7 +129,7 @@
     },
     {
       "id": "17-iniettori",
-      "quando": "2026-12-22T16:00",
+      "quando": "2026-12-21T16:00",
       "video": "17-iniettori.mp4",
       "copertina": "17-iniettori-cover.jpg",
       "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
@@ -147,9 +138,18 @@
     },
     {
       "id": "18-distribuzione",
-      "quando": "2026-12-23T16:00",
+      "quando": "2026-12-22T16:00",
       "video": "18-distribuzione.mp4",
       "copertina": "18-distribuzione-cover.jpg",
+      "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    },
+    {
+      "id": "14-motore-scoppio",
+      "quando": "2026-12-23T16:00",
+      "video": "14-motore-scoppio.mp4",
+      "copertina": "14-motore-scoppio-cover.jpg",
       "caption": "🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…\n\nScrivimi nei commenti cosa vuoi che ti spieghi 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""

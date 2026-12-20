@@ -18,6 +18,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-18T16:00 | 12-airbag | pubblicato |
 | 2026-12-19T16:00 | 13-sensore-pioggia | pubblicato |
 | 2026-12-20T16:00 | 16-cambio | pubblicato |
+| 2026-12-21T16:00 | 20-iniettori-aria | in calendario |
 | 2026-12-22T16:00 | 18-distribuzione | in calendario |
 | 2026-12-23T16:00 | 14-motore-scoppio | in calendario |
 | 2026-12-24T16:00 | 15-keyless | in calendario |
@@ -155,6 +156,16 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ```
 
 ## 16-cambio
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 20-iniettori-aria
 
 ```
 🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…

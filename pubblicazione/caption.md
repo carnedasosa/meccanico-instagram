@@ -16,13 +16,13 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-16T16:00 | 10-radiatore | pubblicato |
 | 2026-12-17T16:00 | 11-frizione | pubblicato |
 | 2026-12-18T16:00 | 12-airbag | pubblicato |
-| 2026-12-19T16:00 | 13-sensore-pioggia | in calendario |
-| 2026-12-20T16:00 | 16-cambio | in calendario |
-| 2026-12-21T16:00 | 17-iniettori | in calendario |
+| 2026-12-19T16:00 | 13-sensore-pioggia | pubblicato |
+| 2026-12-20T16:00 | 16-cambio | pubblicato |
 | 2026-12-22T16:00 | 18-distribuzione | in calendario |
 | 2026-12-23T16:00 | 14-motore-scoppio | in calendario |
 | 2026-12-24T16:00 | 15-keyless | in calendario |
 | 2026-12-25T16:00 | 19-cut-off | in calendario |
+| 2027-01-21T16:00 | 17-iniettori | in calendario |
 
 ## 03-abs
 
@@ -164,16 +164,6 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 #auto #motori #comefunziona
 ```
 
-## 17-iniettori
-
-```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
-
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
-
-#auto #motori #comefunziona
-```
-
 ## 18-distribuzione
 
 ```
@@ -205,6 +195,16 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ```
 
 ## 19-cut-off
+
+```
+🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+
+Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+
+#auto #motori #comefunziona
+```
+
+## 17-iniettori
 
 ```
 🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…

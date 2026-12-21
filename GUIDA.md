@@ -36,6 +36,7 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
   "copertina": "03-copertina.png",
   "meccanico_ok": false,
   "etichetta_ia": true,
+  "domanda": "Perché devi premere la frizione?",
   "caption": "",
   "primo_commento": ""
 }
@@ -44,7 +45,8 @@ Ogni cartella `video/NN-nome/` ha un `pubblicazione.json`:
 - **`meccanico_ok`**: finché non è `true`, il reel **non entra in calendario**. Va messo `true` solo dopo la revisione del meccanico (regola del progetto), tranne che per i reel della produzione automatica: dal 3/12/2026, per decisione dell'utente, la routine lo mette `true` da sola e il meccanico rivede il reel dopo l'uscita (campo `revisione_meccanico`, ignorato da `carica.py`; procedura in `../PRODUZIONE-AUTOMATICA.md`).
 - **`quando`**: ora italiana. Vuoto = non in calendario.
 - **`video`**: il master finale. Dopo l'approvazione si rinomina da `-PROVA.mp4` a `-FINALE.mp4` (`video/LEGGIMI.md`) e si aggiorna qui. Il `-GIUNTA-LOOP.mp4` viene rifiutato; un nome con `PROVA` dà solo un avviso.
-- **`caption`**: vuota = si usa `didascalia.txt` (la didascalia fissa, uguale su ogni reel). Definitiva dal 3/12/2026. Se manca, `carica.py` non mette in calendario nessun reel senza caption propria.
+- **`domanda`**: la prima riga della didascalia, cioè l'hook del reel scritto come domanda. **Obbligatoria** dal 22/12/2026: senza, `carica.py` salta il reel.
+- **`caption`**: vuota = si usa `didascalia.txt`, dove `{domanda}` viene sostituito con la domanda del reel e il resto è uguale per tutti (versione scelta dall'utente il 22/12/2026). Se la riempi, vale quella e la domanda non serve.
 - **`etichetta_ia`**: impostata a `true` di default perché la voce è sintetica (Gemini TTS), come per Lino e Il Conto: Instagram mostra «Info IA». È una scelta tua: con `false` il parametro non viene mandato.
 - **`primo_commento`**: facoltativo, serve il permesso `instagram_business_manage_comments`.
 

@@ -2,7 +2,7 @@
 """Prepara la pubblicazione di @meccanico.spiega: mette in calendario i reel pronti.
 
 Legge, nella cartella del progetto (quella sopra meccanico-instagram/):
-  didascalia.txt                         la didascalia fissa, uguale su ogni reel (regola 6 del format)
+  didascalia.txt                         la didascalia: {domanda} diventa la domanda del reel, il resto è fisso (regola 6 del format)
   video/NN-nome/pubblicazione.json       una scheda per reel, la scrive chi finisce il reel
 
 Formato di pubblicazione.json (i percorsi sono relativi alla cartella del reel):
@@ -12,6 +12,7 @@ Formato di pubblicazione.json (i percorsi sono relativi alla cartella del reel):
     "copertina": "03-copertina.png",       # PNG o JPEG: il PNG viene convertito
     "meccanico_ok": false,                 # true dopo la revisione del meccanico (reel della routine automatica: revisione dopo l'uscita, dal 3/12/2026)
     "etichetta_ia": true,                  # facoltativo: dichiarazione IA di Instagram (default qui sotto)
+    "domanda": "Perché devi premere la frizione?",  # prima riga della didascalia (sostituisce {domanda})
     "caption": "",                         # facoltativo: se vuoto si usa didascalia.txt
     "primo_commento": ""                   # facoltativo: serve il permesso instagram_business_manage_comments
   }
@@ -108,7 +109,12 @@ def controlla_reel(cartella, didascalia, avvisi):
     except ValueError:
         return None, f"data non valida: {quando!r} (formato 2026-11-20T18:00)"
 
-    testo = (p.get("caption") or "").strip() or didascalia
+    testo = (p.get("caption") or "").strip()
+    if not testo:
+        domanda = (p.get("domanda") or "").strip()
+        if "{domanda}" in didascalia and not domanda:
+            return None, "manca \"domanda\" in pubblicazione.json (la prima riga della didascalia)"
+        testo = didascalia.replace("{domanda}", domanda)
     if not testo:
         return None, "nessuna caption e didascalia.txt vuota o mancante"
     if len(testo) > 2200:

@@ -18,7 +18,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-18T16:00 | 12-airbag | pubblicato |
 | 2026-12-19T16:00 | 13-sensore-pioggia | pubblicato |
 | 2026-12-20T16:00 | 16-cambio | pubblicato |
-| 2026-12-21T16:00 | 20-iniettori-aria | in calendario |
+| 2026-12-21T16:00 | 20-iniettori-aria | pubblicato |
 | 2026-12-22T16:00 | 18-distribuzione | in calendario |
 | 2026-12-23T16:00 | 14-motore-scoppio | in calendario |
 | 2026-12-24T16:00 | 15-keyless | in calendario |
@@ -178,9 +178,11 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ## 18-distribuzione
 
 ```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+🚗 Perché devi cambiare la cinghia?
 
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
 ```
@@ -188,9 +190,11 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ## 14-motore-scoppio
 
 ```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+🚗 Sai quanti scoppi fa il motore in un minuto?
 
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
 ```
@@ -198,9 +202,11 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ## 15-keyless
 
 ```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?
 
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
 ```
@@ -208,9 +214,11 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ## 19-cut-off
 
 ```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+🚗 Perché in discesa devi tenere la marcia?
 
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
 ```
@@ -218,9 +226,11 @@ Scrivimi nei commenti cosa vuoi che ti spieghi 👇
 ## 17-iniettori
 
 ```
-🔧 Vuoi capire come funziona davvero la tua auto? Su @meccanico.spiega te lo spiego in modo semplice e visivo, anche se non hai mai aperto un cofano: come fa a frenare senza bloccare le ruote, perché in curva le gomme non strisciano, cosa le impedisce di accelerare per sempre…
+🚗 Perché devi premere l'acceleratore?
 
-Scrivimi nei commenti cosa vuoi che ti spieghi 👇
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
 ```

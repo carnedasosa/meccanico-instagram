@@ -1,7 +1,7 @@
 {
   "_note": "TikTok e YouTube tramite Buffer (altri_social.py, guida in GUIDA-TIKTOK-YOUTUBE.md). 'dal' vuoto = piattaforma spenta; con una data (AAAA-MM-GG) i reel in calendario da quel giorno escono alla stessa ora di Instagram e quelli già usciti prima riempiono i posti liberi di 'orari_recupero', dal più visto: in tutto escono tanti video al giorno quanti sono gli orari. Lista vuota = niente recupero. 'escludi' = reel da non portare.",
   "tiktok": { "dal": "", "orari_recupero": ["12:30", "16:00"] },
-  "youtube": { "dal": "", "orari_recupero": ["12:30", "16:00"] },
+  "youtube": { "dal": "2026-12-23", "orari_recupero": ["16:00"] },
   "escludi": [],
   "titoli": {
     "01-velocita": "Immagina che la tua auto prenda +20 km/h ogni 5 secondi, senza mai smettere",

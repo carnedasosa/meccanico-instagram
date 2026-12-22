@@ -7,6 +7,7 @@ I reel sono gli stessi di Instagram, con lo stesso calendario. GitHub consegna a
 
 - **Reel nuovi:** stessa ora di Instagram (16:00).
 - **Due video al giorno** (deciso dall'utente il 22/12/2026) finché non si è recuperato tutto Instagram: alle 12:30 un reel già uscito, alle 16:00 quello nuovo. Se quel giorno non c'è un reel nuovo, alle 16:00 ne esce un altro già uscito. Si parte dal più visto (la frizione). Finito il recupero, resta solo il reel nuovo.
+- **YouTube, un video al giorno alle 16:00** (dal 23/12/2026): il piano gratuito di Buffer accetta [uno Short ogni 24 ore per canale](https://support.buffer.com/en-us/articles/temporary-youtube-shorts-limits-Ao73PFhXaG) (3 a pagamento) e rifiuta gli altri. Il limite è temporaneo. I video caricati a mano da YouTube Studio non contano; vanno segnati in `pubblicazione/pubblicati_social.json` con stato `sent`, altrimenti escono due volte.
 - **Testo:** `pubblicazione/didascalia_social.txt`, uguale a quello di Instagram ma senza @. La prima riga è la domanda del reel, che su YouTube fa anche da titolo.
 - **Etichetta IA:** come su Instagram (`etichetta_ia` nella scheda).
 - **Copertina:** Buffer non accetta le nostre. TikTok usa il fotogramma a 1,5 secondi, YouTube ne sceglie uno.

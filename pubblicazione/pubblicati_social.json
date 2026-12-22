@@ -12,6 +12,69 @@
       "quando": "2026-12-23T16:00+01:00",
       "recupero": false,
       "stato": "scheduled"
+    },
+    "11-frizione": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-23T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/Nr6iVHxctlk"
+    },
+    "16-cambio": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-24T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/6DFSXftFLZc"
+    },
+    "20-iniettori-aria": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-25T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/Z_DITY73H8U"
+    },
+    "10-radiatore": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-26T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/TnOJXPf7saI"
+    },
+    "05-batteria": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-27T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/RF_XGiHDyxY"
+    },
+    "13-sensore-pioggia": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-28T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/VgTslbVBXug"
+    },
+    "08-olio": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-29T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/xUdKdZTFhO0"
+    },
+    "09-freni": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-30T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/mU3oJXxvrRY"
+    },
+    "01-velocita": {
+      "post_id": "youtube-studio",
+      "quando": "2026-12-31T12:30+01:00",
+      "recupero": true,
+      "stato": "sent",
+      "link": "https://youtube.com/shorts/6IIZoKXieRk"
     }
   }
 }

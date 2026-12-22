@@ -1,0 +1,23 @@
+{
+  "_note": "TikTok e YouTube tramite Buffer (altri_social.py, guida in GUIDA-TIKTOK-YOUTUBE.md). 'dal' vuoto = piattaforma spenta; con una data (AAAA-MM-GG) i reel in calendario da quel giorno escono alla stessa ora di Instagram e quelli già usciti prima riempiono i posti liberi di 'orari_recupero', dal più visto: in tutto escono tanti video al giorno quanti sono gli orari. Lista vuota = niente recupero. 'escludi' = reel da non portare.",
+  "tiktok": { "dal": "", "orari_recupero": ["12:30", "16:00"] },
+  "youtube": { "dal": "", "orari_recupero": ["12:30", "16:00"] },
+  "escludi": [],
+  "titoli": {
+    "01-velocita": "Immagina che la tua auto prenda +20 km/h ogni 5 secondi, senza mai smettere",
+    "02-differenziale": "Quando curvi, le ruote della tua auto girano a velocità diverse",
+    "03-abs": "Quando inchiodi, la tua auto frena e molla il freno fino a 15 volte al secondo",
+    "04-turbo": "In tante auto c'è una girandola che gira col fumo dello scarico",
+    "05-batteria": "Perché col freddo l'auto non parte?",
+    "06-climatizzatore": "Perché i vetri si appannano?",
+    "07-aquaplaning": "Sotto la pioggia, la tua auto può galleggiare sull'asfalto",
+    "08-olio": "Perché il motore della tua auto ha bisogno dell'olio?",
+    "09-freni": "Con un piede fermi un'auto che pesa più di una tonnellata",
+    "10-radiatore": "Nel tuo motore c'è un fuoco fino a 2000 gradi, ma il motore non si scioglie",
+    "11-frizione": "Perché devi premere la frizione?",
+    "12-airbag": "Dentro il volante c'è un cuscino che si gonfia più veloce di un battito di ciglia",
+    "13-sensore-pioggia": "In tante auto il tergicristallo sente la pioggia e parte da solo",
+    "16-cambio": "Perché devi cambiare marcia?",
+    "20-iniettori-aria": "Perché premi il gas ed entra aria?"
+  }
+}

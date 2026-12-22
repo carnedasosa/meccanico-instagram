@@ -1,0 +1,63 @@
+name: TikTok e YouTube
+
+# Separato da pubblica.yml: un problema qui non deve mai fermare Instagram.
+# Consegna a Buffer i video delle 24 ore successive; all'ora giusta pubblica Buffer.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      cosa:
+        description: "cosa fare"
+        type: choice
+        options: [giro, controlla, prova, riprova]
+        default: giro
+      reel:
+        description: "id del reel (solo per prova e riprova)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-meccanico
+  cancel-in-progress: false
+
+jobs:
+  social:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: pubblicazione
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consegna i video a Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORG_ID: ${{ secrets.BUFFER_ORG_ID }}
+          BUFFER_TIKTOK_ID: ${{ secrets.BUFFER_TIKTOK_ID }}
+          BUFFER_YOUTUBE_ID: ${{ secrets.BUFFER_YOUTUBE_ID }}
+          COSA: ${{ inputs.cosa || 'giro' }}
+          REEL: ${{ inputs.reel }}
+        run: |
+          case "$COSA" in
+            prova|riprova) python3 altri_social.py "--$COSA" "$REEL" ;;
+            *) python3 altri_social.py "--$COSA" ;;
+          esac
+      - name: Salva lo stato
+        if: always()   # anche se una piattaforma è fallita: quello già consegnato deve restare registrato
+        run: |
+          [ -f pubblicati_social.json ] || exit 0
+          git config user.name "meccanico-bot"
+          git config user.email "actions@github.com"
+          git add pubblicati_social.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "TikTok e YouTube: stato aggiornato"
+          for n in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1

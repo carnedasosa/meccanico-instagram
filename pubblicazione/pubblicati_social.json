@@ -6,6 +6,12 @@
       "recupero": false,
       "stato": "sent",
       "link": "https://youtube.com/shorts/VCzXT8nmIbo"
+    },
+    "21-cambio-automatico": {
+      "post_id": "6b2a9eb7ff528d5a9c67f462",
+      "quando": "2026-12-23T16:00+01:00",
+      "recupero": false,
+      "stato": "scheduled"
     }
   }
 }

@@ -81,6 +81,13 @@
       "post_id": "6b2c338fa67e7d5caa4c1adc",
       "quando": "2026-12-24T16:00+01:00",
       "recupero": false,
+      "stato": "sent",
+      "link": "https://www.youtube.com/shorts/72cYITwEoRs"
+    },
+    "14-motore-scoppio": {
+      "post_id": "6b2d6b519b795f9a8dbb2377",
+      "quando": "2026-12-25T16:00+01:00",
+      "recupero": false,
       "stato": "scheduled"
     }
   }

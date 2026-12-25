@@ -20,10 +20,10 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-20T16:00 | 16-cambio | pubblicato |
 | 2026-12-21T16:00 | 20-iniettori-aria | pubblicato |
 | 2026-12-22T16:00 | 18-distribuzione | pubblicato |
-| 2026-12-23T16:00 | 21-cambio-automatico | in calendario |
-| 2026-12-24T16:00 | 22-acceleratore | in calendario |
-| 2026-12-25T16:00 | 14-motore-scoppio | in calendario |
-| 2026-12-26T16:00 | 15-keyless | in calendario |
+| 2026-12-23T16:00 | 21-cambio-automatico | pubblicato |
+| 2026-12-24T16:00 | 22-acceleratore | pubblicato |
+| 2026-12-25T16:00 | 14-motore-scoppio | pubblicato |
+| 2026-12-26T16:00 | 29-folle | in calendario |
 | 2026-12-27T16:00 | 19-cut-off | in calendario |
 | 2026-12-28T16:00 | 27-condensa | in calendario |
 | 2026-12-29T16:00 | 25-servosterzo | in calendario |
@@ -31,6 +31,7 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-31T16:00 | 28-motore-elettrico | in calendario |
 | 2027-01-01T16:00 | 23-pneumatico | in calendario |
 | 2027-01-02T16:00 | 24-sincronizzatore | in calendario |
+| 2027-01-03T16:00 | 15-keyless | in calendario |
 | 2027-01-21T16:00 | 17-iniettori | in calendario |
 
 ## 03-abs
@@ -243,10 +244,10 @@ Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 #auto #motori #comefunziona
 ```
 
-## 15-keyless
+## 29-folle
 
 ```
-🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?
+🚗 Perché al semaforo devi mettere in folle?
 
 Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
 
@@ -349,6 +350,18 @@ Primo commento:
 
 ```
 Il video che avevi chiesto, @_giulianodeve
+```
+
+## 15-keyless
+
+```
+🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?
+
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
+
+#auto #motori #comefunziona
 ```
 
 ## 17-iniettori

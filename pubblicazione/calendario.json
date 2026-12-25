@@ -173,11 +173,11 @@
       "primo_commento": ""
     },
     {
-      "id": "15-keyless",
+      "id": "29-folle",
       "quando": "2026-12-26T16:00",
-      "video": "15-keyless.mp4",
-      "copertina": "15-keyless-cover.jpg",
-      "caption": "🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "video": "29-folle.mp4",
+      "copertina": "29-folle-cover.jpg",
+      "caption": "🚗 Perché al semaforo devi mettere in folle?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""
     },
@@ -243,6 +243,15 @@
       "caption": "🚗 Perché non devi forzare la marcia?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": "Il video che avevi chiesto, @_giulianodeve"
+    },
+    {
+      "id": "15-keyless",
+      "quando": "2027-01-03T16:00",
+      "video": "15-keyless.mp4",
+      "copertina": "15-keyless-cover.jpg",
+      "caption": "🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
     },
     {
       "id": "17-iniettori",

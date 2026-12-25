@@ -88,6 +88,13 @@
       "post_id": "6b2d6b519b795f9a8dbb2377",
       "quando": "2026-12-25T16:00+01:00",
       "recupero": false,
+      "stato": "sent",
+      "link": "https://www.youtube.com/shorts/j7c8CN_xttk"
+    },
+    "15-keyless": {
+      "post_id": "6b2ebb3873b72b98a4c9f058",
+      "quando": "2026-12-26T16:00+01:00",
+      "recupero": false,
       "stato": "scheduled"
     }
   }

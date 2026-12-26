@@ -95,6 +95,13 @@
       "post_id": "6b2ebb3873b72b98a4c9f058",
       "quando": "2026-12-26T16:00+01:00",
       "recupero": false,
+      "stato": "sent",
+      "link": "https://www.youtube.com/shorts/dEJy8viT9JI"
+    },
+    "19-cut-off": {
+      "post_id": "6b2ffd6508ffecf39e8fb683",
+      "quando": "2026-12-27T16:00+01:00",
+      "recupero": false,
       "stato": "scheduled"
     }
   }

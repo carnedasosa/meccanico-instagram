@@ -102,6 +102,13 @@
       "post_id": "6b2ffd6508ffecf39e8fb683",
       "quando": "2026-12-27T16:00+01:00",
       "recupero": false,
+      "stato": "sent",
+      "link": "https://www.youtube.com/shorts/Ih33nDN-VjQ"
+    },
+    "27-condensa": {
+      "post_id": "6b316cc765381f754b57f054",
+      "quando": "2026-12-28T16:00+01:00",
+      "recupero": false,
       "stato": "scheduled"
     }
   }

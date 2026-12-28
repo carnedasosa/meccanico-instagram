@@ -109,7 +109,8 @@
       "post_id": "6b316cc765381f754b57f054",
       "quando": "2026-12-28T16:00+01:00",
       "recupero": false,
-      "stato": "scheduled"
+      "stato": "sent",
+      "link": "https://www.youtube.com/shorts/uYFXCnPXzgQ"
     }
   }
 }

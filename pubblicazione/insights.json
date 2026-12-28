@@ -1,10 +1,10 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-28T15:07:40Z",
+  "letto_il": "2026-12-28T15:36:19Z",
   "account": {
     "username": "meccanico.spiega",
-    "follower": 4132,
-    "seguiti": 4,
+    "follower": 4133,
+    "seguiti": 2,
     "post": 22
   },
   "insights": "ok",
@@ -14,30 +14,30 @@
       "permalink": "https://www.instagram.com/reel/DhfyQ6tIUT_/",
       "pubblicato_il": "2026-12-28T15:07:09+0000",
       "tipo": "REELS",
-      "like": 0,
+      "like": 5,
       "commenti": 0,
-      "copertura": 0,
-      "visualizzazioni": 0,
+      "copertura": 76,
+      "visualizzazioni": 265,
       "salvataggi": 0,
       "condivisioni": 0,
-      "interazioni": 0,
-      "tempo_medio_ms": 0,
-      "abbandono_3s": 0
+      "interazioni": 5,
+      "tempo_medio_ms": 8492,
+      "abbandono_3s": 32
     },
     {
       "media_id": "18103113257449074",
       "permalink": "https://www.instagram.com/reel/DhdQ4CfuhaL/",
       "pubblicato_il": "2026-12-27T15:36:57+0000",
       "tipo": "REELS",
-      "like": 304,
+      "like": 306,
       "commenti": 1,
-      "copertura": 9838,
-      "visualizzazioni": 11751,
+      "copertura": 9940,
+      "visualizzazioni": 11900,
       "salvataggi": 71,
       "condivisioni": 36,
-      "interazioni": 423,
-      "tempo_medio_ms": 24262,
-      "abbandono_3s": 46.5
+      "interazioni": 425,
+      "tempo_medio_ms": 24152,
+      "abbandono_3s": 46.6
     },
     {
       "media_id": "18118392128615970",
@@ -47,11 +47,11 @@
       "like": 80,
       "commenti": 2,
       "copertura": 2178,
-      "visualizzazioni": 3052,
+      "visualizzazioni": 3054,
       "salvataggi": 13,
-      "condivisioni": 12,
-      "interazioni": 108,
-      "tempo_medio_ms": 24341,
+      "condivisioni": 13,
+      "interazioni": 109,
+      "tempo_medio_ms": 24331,
       "abbandono_3s": 42.6
     },
     {
@@ -62,11 +62,11 @@
       "like": 113,
       "commenti": 3,
       "copertura": 2851,
-      "visualizzazioni": 3926,
+      "visualizzazioni": 3928,
       "salvataggi": 17,
       "condivisioni": 6,
       "interazioni": 139,
-      "tempo_medio_ms": 20862,
+      "tempo_medio_ms": 20855,
       "abbandono_3s": 41.1
     },
     {
@@ -77,11 +77,11 @@
       "like": 1062,
       "commenti": 15,
       "copertura": 40502,
-      "visualizzazioni": 47026,
+      "visualizzazioni": 47043,
       "salvataggi": 114,
       "condivisioni": 39,
       "interazioni": 1249,
-      "tempo_medio_ms": 30381,
+      "tempo_medio_ms": 30382,
       "abbandono_3s": 30.1
     },
     {
@@ -91,13 +91,13 @@
       "tipo": "REELS",
       "like": 135,
       "commenti": 3,
-      "copertura": 3164,
-      "visualizzazioni": 4210,
+      "copertura": 3168,
+      "visualizzazioni": 4211,
       "salvataggi": 32,
       "condivisioni": 5,
       "interazioni": 176,
-      "tempo_medio_ms": 26926,
-      "abbandono_3s": 39.1
+      "tempo_medio_ms": 26904,
+      "abbandono_3s": 39.2
     },
     {
       "media_id": "18661076899053997",
@@ -107,11 +107,11 @@
       "like": 231,
       "commenti": 7,
       "copertura": 5631,
-      "visualizzazioni": 7800,
+      "visualizzazioni": 7803,
       "salvataggi": 44,
       "condivisioni": 30,
       "interazioni": 315,
-      "tempo_medio_ms": 27230,
+      "tempo_medio_ms": 27221,
       "abbandono_3s": 32.8
     },
     {
@@ -122,11 +122,11 @@
       "like": 1841,
       "commenti": 12,
       "copertura": 56534,
-      "visualizzazioni": 67622,
+      "visualizzazioni": 67628,
       "salvataggi": 325,
       "condivisioni": 119,
       "interazioni": 2310,
-      "tempo_medio_ms": 26165,
+      "tempo_medio_ms": 26164,
       "abbandono_3s": 30.1
     },
     {
@@ -134,14 +134,14 @@
       "permalink": "https://www.instagram.com/reel/DhLL3WqzoJq/",
       "pubblicato_il": "2026-12-20T15:06:49+0000",
       "tipo": "REELS",
-      "like": 13334,
+      "like": 13345,
       "commenti": 23,
-      "copertura": 249925,
-      "visualizzazioni": 314818,
-      "salvataggi": 2969,
-      "condivisioni": 1828,
-      "interazioni": 18285,
-      "tempo_medio_ms": 31671,
+      "copertura": 249965,
+      "visualizzazioni": 314999,
+      "salvataggi": 2972,
+      "condivisioni": 1831,
+      "interazioni": 18302,
+      "tempo_medio_ms": 31664,
       "abbandono_3s": 42.3
     },
     {
@@ -152,7 +152,7 @@
       "like": 398,
       "commenti": 7,
       "copertura": 12865,
-      "visualizzazioni": 15924,
+      "visualizzazioni": 15926,
       "salvataggi": 48,
       "condivisioni": 8,
       "interazioni": 469,
@@ -179,13 +179,13 @@
       "permalink": "https://www.instagram.com/reel/DhDdbbZKfF7/",
       "pubblicato_il": "2026-12-17T15:06:23+0000",
       "tipo": "REELS",
-      "like": 18016,
+      "like": 18017,
       "commenti": 79,
       "copertura": 249038,
-      "visualizzazioni": 290926,
+      "visualizzazioni": 290929,
       "salvataggi": 3647,
       "condivisioni": 3892,
-      "interazioni": 25839,
+      "interazioni": 25840,
       "tempo_medio_ms": 33372,
       "abbandono_3s": 36.6
     },
@@ -197,7 +197,7 @@
       "like": 2325,
       "commenti": 8,
       "copertura": 28453,
-      "visualizzazioni": 37556,
+      "visualizzazioni": 37557,
       "salvataggi": 348,
       "condivisioni": 207,
       "interazioni": 2923,
@@ -242,12 +242,12 @@
       "like": 180,
       "commenti": 2,
       "copertura": 4443,
-      "visualizzazioni": 5190,
+      "visualizzazioni": 5191,
       "salvataggi": 19,
       "condivisioni": 12,
       "interazioni": 216,
       "tempo_medio_ms": 31876,
-      "abbandono_3s": 32
+      "abbandono_3s": 31.9
     },
     {
       "media_id": "18113966492272452",
@@ -272,11 +272,11 @@
       "like": 996,
       "commenti": 2,
       "copertura": 20719,
-      "visualizzazioni": 25955,
+      "visualizzazioni": 25957,
       "salvataggi": 120,
       "condivisioni": 43,
       "interazioni": 1177,
-      "tempo_medio_ms": 34730,
+      "tempo_medio_ms": 34728,
       "abbandono_3s": 35.7
     },
     {
@@ -306,7 +306,7 @@
       "salvataggi": 20,
       "condivisioni": 10,
       "interazioni": 283,
-      "tempo_medio_ms": 35284,
+      "tempo_medio_ms": 35290,
       "abbandono_3s": 31.2
     },
     {
@@ -331,13 +331,13 @@
       "tipo": "REELS",
       "like": 65,
       "commenti": 1,
-      "copertura": 1320,
+      "copertura": 1322,
       "visualizzazioni": 1672,
       "salvataggi": 3,
       "condivisioni": 6,
       "interazioni": 76,
-      "tempo_medio_ms": 49754,
-      "abbandono_3s": 23
+      "tempo_medio_ms": 49716,
+      "abbandono_3s": 23.1
     }
   ],
   "errore": null

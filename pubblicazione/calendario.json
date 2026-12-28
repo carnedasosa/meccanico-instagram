@@ -200,20 +200,20 @@
       "primo_commento": ""
     },
     {
-      "id": "25-servosterzo",
+      "id": "30-frizione-2",
       "quando": "2026-12-29T16:00",
-      "video": "25-servosterzo.mp4",
-      "copertina": "25-servosterzo-cover.jpg",
-      "caption": "🚗 Perché giri il volante senza sforzo?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "video": "30-frizione-2.mp4",
+      "copertina": "30-frizione-2-cover.jpg",
+      "caption": "🚗 Perché devi premere la frizione?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""
     },
     {
-      "id": "26-marce-alte",
+      "id": "31-cambio-2",
       "quando": "2026-12-30T16:00",
-      "video": "26-marce-alte.mp4",
-      "copertina": "26-marce-alte-cover.jpg",
-      "caption": "🚗 Perché in autostrada devi mettere la quinta?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "video": "31-cambio-2.mp4",
+      "copertina": "31-cambio-2-cover.jpg",
+      "caption": "🚗 Perché devi cambiare marcia?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""
     },
@@ -250,6 +250,24 @@
       "video": "15-keyless.mp4",
       "copertina": "15-keyless-cover.jpg",
       "caption": "🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    },
+    {
+      "id": "25-servosterzo",
+      "quando": "2027-01-04T16:00",
+      "video": "25-servosterzo.mp4",
+      "copertina": "25-servosterzo-cover.jpg",
+      "caption": "🚗 Perché giri il volante senza sforzo?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": ""
+    },
+    {
+      "id": "26-marce-alte",
+      "quando": "2027-01-05T16:00",
+      "video": "26-marce-alte.mp4",
+      "copertina": "26-marce-alte-cover.jpg",
+      "caption": "🚗 Perché in autostrada devi mettere la quinta?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""
     },

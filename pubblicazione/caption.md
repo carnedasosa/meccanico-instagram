@@ -23,15 +23,17 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-23T16:00 | 21-cambio-automatico | pubblicato |
 | 2026-12-24T16:00 | 22-acceleratore | pubblicato |
 | 2026-12-25T16:00 | 14-motore-scoppio | pubblicato |
-| 2026-12-26T16:00 | 29-folle | in calendario |
-| 2026-12-27T16:00 | 19-cut-off | in calendario |
-| 2026-12-28T16:00 | 27-condensa | in calendario |
-| 2026-12-29T16:00 | 25-servosterzo | in calendario |
-| 2026-12-30T16:00 | 26-marce-alte | in calendario |
+| 2026-12-26T16:00 | 29-folle | pubblicato |
+| 2026-12-27T16:00 | 19-cut-off | pubblicato |
+| 2026-12-28T16:00 | 27-condensa | pubblicato |
+| 2026-12-29T16:00 | 30-frizione-2 | in calendario |
+| 2026-12-30T16:00 | 31-cambio-2 | in calendario |
 | 2026-12-31T16:00 | 28-motore-elettrico | in calendario |
 | 2027-01-01T16:00 | 23-pneumatico | in calendario |
 | 2027-01-02T16:00 | 24-sincronizzatore | in calendario |
 | 2027-01-03T16:00 | 15-keyless | in calendario |
+| 2027-01-04T16:00 | 25-servosterzo | in calendario |
+| 2027-01-05T16:00 | 26-marce-alte | in calendario |
 | 2027-01-21T16:00 | 17-iniettori | in calendario |
 
 ## 03-abs
@@ -280,10 +282,10 @@ Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 #auto #motori #comefunziona
 ```
 
-## 25-servosterzo
+## 30-frizione-2
 
 ```
-🚗 Perché giri il volante senza sforzo?
+🚗 Perché devi premere la frizione?
 
 Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
 
@@ -292,10 +294,10 @@ Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 #auto #motori #comefunziona
 ```
 
-## 26-marce-alte
+## 31-cambio-2
 
 ```
-🚗 Perché in autostrada devi mettere la quinta?
+🚗 Perché devi cambiare marcia?
 
 Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
 
@@ -356,6 +358,30 @@ Il video che avevi chiesto, @_giulianodeve
 
 ```
 🚗 Come fa la chiave ad aprire l'auto senza che la tocchi?
+
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
+
+#auto #motori #comefunziona
+```
+
+## 25-servosterzo
+
+```
+🚗 Perché giri il volante senza sforzo?
+
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
+
+#auto #motori #comefunziona
+```
+
+## 26-marce-alte
+
+```
+🚗 Perché in autostrada devi mettere la quinta?
 
 Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
 

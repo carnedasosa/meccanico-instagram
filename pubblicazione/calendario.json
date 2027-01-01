@@ -227,13 +227,13 @@
       "primo_commento": ""
     },
     {
-      "id": "23-pneumatico",
+      "id": "32-muso",
       "quando": "2027-01-01T16:00",
-      "video": "23-pneumatico.mp4",
-      "copertina": "23-pneumatico-cover.jpg",
-      "caption": "🚗 Perché devi gonfiare le ruote?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "video": "32-muso.mp4",
+      "copertina": "32-muso-cover.jpg",
+      "caption": "🚗 Perché il muso deve accartocciarsi?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
-      "primo_commento": "Il video che avevi chiesto, @palmoniemanuele"
+      "primo_commento": ""
     },
     {
       "id": "24-sincronizzatore",
@@ -270,6 +270,15 @@
       "caption": "🚗 Perché in autostrada devi mettere la quinta?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
       "etichetta_ia": true,
       "primo_commento": ""
+    },
+    {
+      "id": "23-pneumatico",
+      "quando": "2027-01-06T16:00",
+      "video": "23-pneumatico.mp4",
+      "copertina": "23-pneumatico-cover.jpg",
+      "caption": "🚗 Perché devi gonfiare le ruote?\n\nTe lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.\n\nCosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇\n\n#auto #motori #comefunziona",
+      "etichetta_ia": true,
+      "primo_commento": "Il video che avevi chiesto, @palmoniemanuele"
     },
     {
       "id": "17-iniettori",

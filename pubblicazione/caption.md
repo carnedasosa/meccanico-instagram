@@ -26,14 +26,15 @@ Generato da `pubblicazione/carica.py`: non modificarlo a mano, cambia `pubblicaz
 | 2026-12-26T16:00 | 29-folle | pubblicato |
 | 2026-12-27T16:00 | 19-cut-off | pubblicato |
 | 2026-12-28T16:00 | 27-condensa | pubblicato |
-| 2026-12-29T16:00 | 30-frizione-2 | in calendario |
-| 2026-12-30T16:00 | 31-cambio-2 | in calendario |
-| 2026-12-31T16:00 | 28-motore-elettrico | in calendario |
-| 2027-01-01T16:00 | 23-pneumatico | in calendario |
+| 2026-12-29T16:00 | 30-frizione-2 | pubblicato |
+| 2026-12-30T16:00 | 31-cambio-2 | pubblicato |
+| 2026-12-31T16:00 | 28-motore-elettrico | pubblicato |
+| 2027-01-01T16:00 | 32-muso | in calendario |
 | 2027-01-02T16:00 | 24-sincronizzatore | in calendario |
 | 2027-01-03T16:00 | 15-keyless | in calendario |
 | 2027-01-04T16:00 | 25-servosterzo | in calendario |
 | 2027-01-05T16:00 | 26-marce-alte | in calendario |
+| 2027-01-06T16:00 | 23-pneumatico | in calendario |
 | 2027-01-21T16:00 | 17-iniettori | in calendario |
 
 ## 03-abs
@@ -318,22 +319,16 @@ Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 #auto #motori #comefunziona
 ```
 
-## 23-pneumatico
+## 32-muso
 
 ```
-🚗 Perché devi gonfiare le ruote?
+🚗 Perché il muso deve accartocciarsi?
 
 Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
 
 Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
-```
-
-Primo commento:
-
-```
-Il video che avevi chiesto, @palmoniemanuele
 ```
 
 ## 24-sincronizzatore
@@ -388,6 +383,24 @@ Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @mec
 Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
 
 #auto #motori #comefunziona
+```
+
+## 23-pneumatico
+
+```
+🚗 Perché devi gonfiare le ruote?
+
+Te lo spiego con parole semplici, anche se non hai mai aperto un cofano. Su @meccanico.spiega trovi un pezzo dell'auto alla volta.
+
+Cosa vuoi che ti spieghi? Scrivilo nei commenti: molti video nascono da lì 👇
+
+#auto #motori #comefunziona
+```
+
+Primo commento:
+
+```
+Il video che avevi chiesto, @palmoniemanuele
 ```
 
 ## 17-iniettori
